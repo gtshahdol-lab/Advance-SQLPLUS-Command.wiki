@@ -13,4 +13,6 @@ Explanation (Hindi में):
 first_name → जिस column में नाम है
 1 → पहला character से शुरू
 4 → कुल 4 characters निकालो
+<img width="1155" height="688" alt="image" src="https://github.com/user-attachments/assets/6fd7a298-89c4-4a05-856d-9ee4672df97b" />
+
 
