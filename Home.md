@@ -41,6 +41,20 @@ SUBSTR(first_name, -4) → first_name के last 4 characters दिखात�
 
 <img width="1075" height="592" alt="image" src="https://github.com/user-attachments/assets/3a23948d-145c-4c8c-9c11-8a7851eb2acc" />
 
+# 3. how to display Last 2 character with First_name on Table of Employees
+
+SQL Query
+
+SELECT SUBSTR(first_name, -2) FROM employees;
+
+<img width="1075" height="592" alt="image" src="https://github.com/user-attachments/assets/c1f1eeb4-2e59-4aa1-b18e-23c1289aeef1" />
+
+
+
+
+
+
+
 
 
 
