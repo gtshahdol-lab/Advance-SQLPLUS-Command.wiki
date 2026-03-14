@@ -49,6 +49,20 @@ SELECT SUBSTR(first_name, -2) FROM employees;
 
 <img width="1075" height="592" alt="image" src="https://github.com/user-attachments/assets/c1f1eeb4-2e59-4aa1-b18e-23c1289aeef1" />
 
+# 4.display employee_id and hire_date 
+
+SELECT employee_id, hire_date FROM employees;
+
+SELECT → जिस data को देखना है उसे चुनने के लिए
+
+employee_id, hire_date → ये दोनों columns दिखेंगे
+
+FROM employees → employees table से data लिया जाएगा
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2602ed07-5d2c-4f08-a002-e553237f63cc" />
+
+
+
 
 
 
