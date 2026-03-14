@@ -51,6 +51,8 @@ SELECT SUBSTR(first_name, -2) FROM employees;
 
 # 4.display employee_id and hire_date 
 
+# SQL Query
+
 SELECT employee_id, hire_date FROM employees;
 
 SELECT → जिस data को देखना है उसे चुनने के लिए
