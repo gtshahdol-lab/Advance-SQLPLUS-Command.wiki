@@ -12,7 +12,8 @@ start_position → किस position से शुरू करना है
 
 length → कितने characters निकालने हैं
 
-SELECT SUBSTR(first_name, 1, 4) FROM employees;
+# SELECT SUBSTR(first_name, 1, 4) FROM employees;
+
 Explanation (Hindi में):
 first_name → जिस column में नाम है
 1 → पहला character से शुरू
