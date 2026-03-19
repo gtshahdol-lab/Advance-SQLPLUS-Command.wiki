@@ -1,6 +1,6 @@
 # 1. how to display First four character with First_name on Table of Employees
 
-UBSTR Function क्या है 
+SUBSTR Function क्या है 
 
 SUBSTR किसी भी string (text) का एक हिस्सा निकालने के लिए इस्तेमाल होता है।
 
